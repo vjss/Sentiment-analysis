@@ -1,0 +1,53 @@
+Review,Sentiment
+"I love this movie!",Positive
+"Worst acting I've ever seen.",Negative
+"The film was okay, not great.",Neutral
+"Absolutely fantastic! A must-watch.",Positive
+"Terrible plot, I was bored.",Negative
+"Just another average film, nothing special.",Neutral
+"Best movie ever! I would watch it again.",Positive
+"The soundtrack was amazing and the acting superb!",Positive
+"Horrible, would not recommend it to anyone.",Negative
+"Great performance, but the plot was predictable.",Neutral
+"Really bad movie, waste of time.",Negative
+"An enjoyable watch, full of surprises.",Positive
+"Nothing to write home about, mediocre at best.",Neutral
+"Definitely the worst movie of the year.",Negative
+"I had a great time watching it!",Positive
+"Absolutely horrendous experience.",Negative
+"Had high hopes, but it was disappointing.",Negative
+"Decent, but could have been better.",Neutral
+"One of the most entertaining movies I've seen.",Positive
+"Totally uninspired and boring.",Negative
+"Good enough for a one-time watch.",Neutral
+"An emotional rollercoaster, loved every moment.",Positive
+"Too slow, I almost fell asleep.",Negative
+"An okay movie for a casual evening.",Neutral
+"A must-see for movie lovers!",Positive
+"Unwatchable, I regret spending money on it.",Negative
+"Nothing extraordinary, but still enjoyable.",Neutral
+"Fantastic movie, would highly recommend.",Positive
+"Awful, a complete disappointment.",Negative
+"Not great, not bad, just okay.",Neutral
+"Perfect movie for a family night.",Positive
+"Totally unoriginal, wouldn't recommend.",Negative
+"An average movie, good for a lazy afternoon.",Neutral
+"Totally worth the watch, I loved it!",Positive
+"Would not suggest this to anyone, it's a disaster.",Negative
+"Okay for a one-time watch, not memorable.",Neutral
+"Amazing acting and plot, loved it!",Positive
+"Nothing special, a forgettable experience.",Neutral
+"One of the worst movies I've ever seen.",Negative
+"Great concept, poorly executed.",Neutral
+"Such an amazing experience, I loved every minute.",Positive
+"Very disappointing, I expected more.",Negative
+"Just okay, nothing more to say.",Neutral
+"Totally mind-blowing, a true masterpiece!",Positive
+"Disastrous, a total waste of time.",Negative
+"Not the best, but not the worst either.",Neutral
+"Fantastic visuals, but the story was weak.",Neutral
+"Excellent movie, I highly recommend it!",Positive
+"Terrible, I couldn't sit through it.",Negative
+"This movie is so bad.",Negative
+"Don't watch this movie."Negative
+"This is the best movie."Positive
